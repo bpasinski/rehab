@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Link previews are bait on purpose: they must NOT reveal what the page is about. -->
+  <title>🏆 You've been nominated!</title>
+  <meta name="description" content="Someone thinks you deserve a very special certificate. Can you guess why? Takes 3 minutes to claim." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rehab.pasi.pl/" />
+  <meta property="og:site_name" content="rehab.pasi.pl" />
+  <meta property="og:title" content="🏆 You've been nominated!" />
+  <meta property="og:description" content="Someone thinks you deserve a very special certificate. Can you guess why? Takes 3 minutes to claim." />
+  <meta property="og:image" content="https://rehab.pasi.pl/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="A gold medal and the words: You've been nominated! Someone thinks you deserve a very special certificate." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="🏆 You've been nominated!" />
+  <meta name="twitter:description" content="Someone thinks you deserve a very special certificate. Can you guess why?" />
+  <meta name="twitter:image" content="https://rehab.pasi.pl/og-image.png" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="pl_PL" />
+  <link rel="alternate" hreflang="en" href="https://rehab.pasi.pl/" />
+  <link rel="alternate" hreflang="pl" href="https://rehab.pasi.pl/pl/" />
+  <link rel="alternate" hreflang="x-default" href="https://rehab.pasi.pl/" />
+  <meta name="theme-color" content="#ffd23f" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏆</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div><span class="progress__label" id="progressLabel">Recovery: 0%</span></div>
+
+  <nav class="lang-switch" aria-label="Language"><a href="./" aria-current="true">EN</a><a href="pl/" hreflang="pl" lang="pl">PL</a></nav>
+
+  <div class="bugs" id="bugs" aria-hidden="true"></div>
+  <div class="squash-toast" id="squashToast" role="status" aria-live="polite"></div>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="tag">🏆 Congratulations, you've been nominated… for rehab 🩹</div>
+    <h1 class="hero__title">Hi <span id="heroName">friend</span>! 👋<br />I heard you said:</h1>
+
+    <div class="bubble bubble--big wobble">
+      <span class="bubble__quote">“The app does not work.”</span>
+    </div>
+
+    <p class="hero__lead">
+      That's okay. Lots of people say it. You are <strong>safe here</strong>.<br />
+      In the next <strong>3 minutes</strong> we'll learn <em>why</em> those words make developers sad,
+      and the <strong>magic words</strong> that make bugs disappear.<br />
+      There will be stickers. 🌟
+    </p>
+
+    <div class="counter card card--yellow">
+      <div class="counter__label">Days since someone told a developer<br /><em>“it doesn't work”</em></div>
+      <div class="counter__value" id="counterValue">0</div>
+      <div class="counter__sub" id="counterSub">Record: 0.0004 days</div>
+    </div>
+
+    <a href="#story" class="btn btn--big">Start my recovery →</a>
+  </header>
+
+  <main>
+    <!-- ============ STEP 1: STORY ============ -->
+    <section id="story" class="step reveal">
+      <div class="step__num">Lesson 1</div>
+      <h2>Story time 📖</h2>
+      <p class="step__intro">Let's pretend for a moment that you are hungry. You call the pizza place.</p>
+
+      <div class="chat card">
+        <div class="chat__row chat__row--you"><span class="avatar">🙂</span><div class="bubble">Hello! The pizza does not work.</div></div>
+        <div class="chat__row chat__row--them"><div class="bubble bubble--alt">Oh no! 😟 Which pizza? Is it cold? Burnt? Did it never arrive? Did it turn into a pineapple?</div><span class="avatar">👨‍🍳</span></div>
+        <div class="chat__row chat__row--you"><span class="avatar">🙂</span><div class="bubble">It just doesn't work.</div></div>
+        <div class="chat__row chat__row--them"><div class="bubble bubble--alt">…are you holding it upside down?</div><span class="avatar">😐</span></div>
+      </div>
+
+      <p class="step__intro">Silly, right? Now you go to the doctor.</p>
+
+      <div class="chat card">
+        <div class="chat__row chat__row--you"><span class="avatar">🙂</span><div class="bubble">Doctor, I am broken.</div></div>
+        <div class="chat__row chat__row--them"><div class="bubble bubble--alt">Where does it hurt? Since when? What were you doing when it started?</div><span class="avatar">👩‍⚕️</span></div>
+        <div class="chat__row chat__row--you"><span class="avatar">🙂</span><div class="bubble">I am just broken. Please fix.</div></div>
+        <div class="chat__row chat__row--them"><div class="bubble bubble--alt">Did you eat the crayons again? 🖍️</div><span class="avatar">🤦‍♀️</span></div>
+      </div>
+
+      <div class="moral card card--green">
+        <span class="moral__icon">💡</span>
+        <p><strong>The moral of the story:</strong> the pizza person and the doctor <em>really want to help you</em>.
+          But they can't help if they don't know <strong>what</strong> is wrong. Developers are exactly the same!</p>
+      </div>
+    </section>
+
+    <!-- ============ STEP 2: DEVELOPER BRAIN ============ -->
+    <section id="brain" class="step reveal">
+      <div class="step__num">Lesson 2</div>
+      <h2>What happens inside a developer's head 🧠</h2>
+      <p class="step__intro">When you say <em>“the app does not work”</em>, the developer's brain does <strong>this</strong>:</p>
+
+      <div class="brain card card--purple">
+        <div class="brain__head">🤯</div>
+        <div class="brain__screen" aria-live="polite"><span id="brainText">Is the server on fire? 🔥</span></div>
+        <button class="btn" id="brainBtn" type="button">Spin the developer's brain 🎰</button>
+        <p class="brain__note">There are about a <strong>million</strong> possible answers. The developer has to guess. Guessing is slow. Slow is sad. 😢</p>
+      </div>
+
+      <div class="facts">
+        <div class="fact card reveal">
+          <div class="fact__emoji">🔮</div>
+          <h3>Developers are not wizards</h3>
+          <p>They can't see your screen. They are not inside your computer. <small>(Yet.)</small></p>
+        </div>
+        <div class="fact card reveal">
+          <div class="fact__emoji">🧱</div>
+          <h3>An app is a huge LEGO castle</h3>
+          <p>It's made of <strong>thousands</strong> of little bricks. “It doesn't work” is like saying <em>“one brick is wrong”</em>. But which one?</p>
+        </div>
+        <div class="fact card reveal">
+          <div class="fact__emoji">🕵️</div>
+          <h3>Fixing bugs is detective work</h3>
+          <p>And guess what? <strong>You are the only witness!</strong> The detective needs <em>your</em> clues to catch the bug.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STEP 3: MAGIC WORDS ============ -->
+    <section id="magic" class="step reveal">
+      <div class="step__num">Lesson 3</div>
+      <h2>The Magic Words ✨</h2>
+      <p class="step__intro">Instead of “it doesn't work”, answer these <strong>five little questions</strong>. One for each finger on your hand! ✋</p>
+
+      <ol class="magic">
+        <li class="magic__item card reveal">
+          <div class="magic__finger">👆</div>
+          <div>
+            <h3>What did you do?</h3>
+            <p class="magic__example">“I clicked the <b>Save</b> button on the invoice page.”</p>
+          </div>
+        </li>
+        <li class="magic__item card reveal">
+          <div class="magic__finger">🤔</div>
+          <div>
+            <h3>What did you expect to happen?</h3>
+            <p class="magic__example">“I expected the invoice to be saved.”</p>
+          </div>
+        </li>
+        <li class="magic__item card reveal">
+          <div class="magic__finger">😱</div>
+          <div>
+            <h3>What happened instead?</h3>
+            <p class="magic__example">“A red box said <b>Error 500</b> and nothing was saved.”</p>
+          </div>
+        </li>
+        <li class="magic__item card reveal">
+          <div class="magic__finger">📍</div>
+          <div>
+            <h3>Where were you?</h3>
+            <p class="magic__example">“In Chrome on my laptop, on the page <b>/invoices/new</b>, logged in as anna@example.com.”</p>
+          </div>
+        </li>
+        <li class="magic__item card reveal">
+          <div class="magic__finger">🔁</div>
+          <div>
+            <h3>Does it happen again?</h3>
+            <p class="magic__example">“Every time I try. It started this morning. Yesterday it was fine.”</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="bonus card card--pink reveal">
+        <div class="bonus__emoji">📸</div>
+        <div>
+          <h3>Bonus sticker: a screenshot!</h3>
+          <p>A picture is worth a thousand words. That's <strong>997 more words</strong> than “it doesn't work”.<br />
+            <small>Windows: <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> · Mac: <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>4</kbd> · Phone: power + volume down.
+              <br />Not a photo of your monitor taken with a potato from across the room. 🥔</small></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STEP 4: QUIZ ============ -->
+    <section id="quiz" class="step reveal">
+      <div class="step__num">Lesson 4</div>
+      <h2>Pop quiz! 📝</h2>
+      <p class="step__intro">Don't worry, it's an easy one. Pick the message that helps the developer the most.</p>
+
+      <div class="quiz" id="quizRoot"></div>
+
+      <div class="quiz__score card card--yellow" id="quizScore" hidden></div>
+    </section>
+
+    <!-- ============ STEP 5: BUILDER ============ -->
+    <section id="builder" class="step reveal">
+      <div class="step__num">Lesson 5</div>
+      <h2>Now you try! 🛠️</h2>
+      <p class="step__intro">Fill in the blanks and press <strong>Copy</strong>. Then send <em>this</em> to your developer instead. Watch them smile. 😊</p>
+
+      <div class="builder">
+        <form class="builder__form card" id="builderForm" autocomplete="off">
+          <label>👆 What did you do?
+            <textarea name="did" rows="2" placeholder="I opened the Reports page and clicked “Export to PDF”."></textarea>
+          </label>
+          <label>🤔 What did you expect?
+            <textarea name="expected" rows="2" placeholder="A PDF file would download."></textarea>
+          </label>
+          <label>😱 What happened instead?
+            <textarea name="actual" rows="2" placeholder="The spinner spins forever. No file. I waited 5 minutes."></textarea>
+          </label>
+          <label>📍 Where? (app, page, browser, phone…)
+            <input name="where" type="text" placeholder="Firefox on Windows, https://app.example.com/reports" />
+          </label>
+          <label>🔁 Does it happen again?
+            <select name="again">
+              <option value="">— pick one —</option>
+              <option>Every single time</option>
+              <option>Sometimes</option>
+              <option>Only happened once</option>
+              <option>I haven't tried again</option>
+            </select>
+          </label>
+          <label class="check"><input type="checkbox" name="screenshot" /> <span>📸 I attached a screenshot (a real one, not a potato one)</span></label>
+        </form>
+
+        <div class="builder__preview card card--paper">
+          <div class="builder__meter">
+            <span>Helpfulness:</span>
+            <div class="meter"><div class="meter__fill" id="meterFill"></div></div>
+            <span id="meterEmoji">😶</span>
+          </div>
+          <pre id="reportPreview" class="report"></pre>
+          <button class="btn" id="copyBtn" type="button">📋 Copy my bug report</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STEP 6: PLEDGE ============ -->
+    <section id="pledge" class="step reveal">
+      <div class="step__num">Final step</div>
+      <h2>The Pledge 🤞</h2>
+      <p class="step__intro">Put your hand on your heart (or your keyboard) and repeat after me:</p>
+
+      <form class="pledge card" id="pledgeForm">
+        <label class="check"><input type="checkbox" required /> <span>I will never again say just <em>“it doesn't work”</em>.</span></label>
+        <label class="check"><input type="checkbox" required /> <span>I will tell <strong>what I did</strong>, <strong>what I expected</strong> and <strong>what happened instead</strong>.</span></label>
+        <label class="check"><input type="checkbox" required /> <span>I will say <strong>where</strong> it happened and if it <strong>happens again</strong>.</span></label>
+        <label class="check"><input type="checkbox" required /> <span>I will send a screenshot. A real one. No potatoes. 🥔</span></label>
+        <label class="pledge__name">My name is
+          <input type="text" id="pledgeName" maxlength="40" placeholder="Your name" required />
+        </label>
+        <button class="btn btn--big" id="graduateBtn" type="submit" disabled>Graduate! 🎓</button>
+      </form>
+
+      <div class="certificate" id="certificate" hidden>
+        <div class="certificate__inner">
+          <div class="certificate__seal">🏅</div>
+          <div class="certificate__kicker">Certificate of Successful Rehabilitation</div>
+          <p>This is to certify that</p>
+          <div class="certificate__name" id="certName">Someone</div>
+          <p>has completed the full recovery program and is now a certified<br /><strong>Excellent Bug Reporter™</strong></p>
+          <p class="certificate__small">and solemnly promises never to say “the app does not work” without the Magic Words ever again.</p>
+          <div class="certificate__footer">
+            <div><div class="sig">Dr. Developer</div><div class="line"></div>Head of Rehabilitation</div>
+            <div><div class="sig" id="certDate">today</div><div class="line"></div>Date of recovery</div>
+          </div>
+        </div>
+        <div class="certificate__actions">
+          <button class="btn" type="button" id="printBtn">🖨️ Print it &amp; hang it on the fridge</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with ❤️ and a <em>tiny</em> bit of frustration by a developer.</p>
+    <p class="footer__small">No users were harmed in the making of this page. Some developers were, though.<br />
+      Psst: try squashing the bugs floating around. See? Bugs are <em>easy</em> to fix when you know exactly where they are. 🐛</p>
+  </footer>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>

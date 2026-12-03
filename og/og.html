@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!-- Source for /og-image.png (EN) and /og-image-pl.png (?lang=pl), 1200x630. Render: open at 1200x630 and screenshot. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@800&family=Caveat:wght@700&display=block" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: "Nunito", sans-serif; color: #2b2340;
+    background: #fff8ec radial-gradient(circle at 1px 1px, rgba(43,35,64,.1) 1.5px, transparent 0) 0 0 / 26px 26px;
+    position: relative;
+  }
+  .card {
+    position: absolute; inset: 40px 40px 46px 40px;
+    background: #fff; border: 5px solid #2b2340; border-radius: 36px;
+    box-shadow: 10px 10px 0 #2b2340;
+  }
+  .text { position: absolute; left: 92px; top: 92px; width: 640px; }
+  .pill {
+    display: inline-block; background: #2b2340; color: #ffd23f;
+    font: 700 26px "Fredoka"; padding: 8px 22px; border-radius: 99px; transform: rotate(-2deg);
+  }
+  h1 { font: 700 84px/1.02 "Fredoka"; margin: 26px 0 18px; letter-spacing: -1px; }
+  h1 .hl { background: linear-gradient(transparent 58%, #ffd23f 58%, #ffd23f 90%, transparent 90%); padding: 0 4px; }
+  p { font-size: 32px; line-height: 1.3; }
+  .hand { position: absolute; left: 340px; bottom: 104px; font: 700 42px "Caveat"; color: #ff5c8a; transform: rotate(-4deg); }
+  .cta {
+    position: absolute; left: 92px; bottom: 92px;
+    font: 700 32px "Fredoka"; color: #fff; background: #ff5c8a;
+    border: 5px solid #2b2340; border-radius: 99px; padding: 12px 34px;
+    box-shadow: 6px 6px 0 #2b2340;
+  }
+  .medal { position: absolute; right: 70px; top: 70px; width: 380px; height: 480px; }
+  .confetti { position: absolute; border: 3px solid #2b2340; border-radius: 4px; }
+</style>
+</head>
+<body>
+  <div class="card"></div>
+
+  <div class="confetti" style="left:720px;top:70px;width:22px;height:34px;background:#3a86ff;transform:rotate(25deg)"></div>
+  <div class="confetti" style="left:770px;top:470px;width:30px;height:18px;background:#06d6a0;transform:rotate(-20deg)"></div>
+  <div class="confetti" style="left:1110px;top:300px;width:20px;height:30px;background:#ff5c8a;transform:rotate(40deg)"></div>
+  <div class="confetti" style="left:1090px;top:520px;width:26px;height:16px;background:#8338ec;transform:rotate(12deg)"></div>
+  <div class="confetti" style="left:690px;top:300px;width:16px;height:26px;background:#ffd23f;transform:rotate(-35deg)"></div>
+
+  <div class="text">
+    <div class="pill" data-i18n="pill">1 award waiting for you</div>
+    <h1 data-i18n="h1">You've been<br /><span class="hl">nominated!</span></h1>
+    <p data-i18n="p">Someone thinks you deserve<br />a very special certificate.</p>
+  </div>
+  <div class="cta" data-i18n="cta">Claim it →</div>
+  <div class="hand" data-i18n="hand">…can you guess why?</div>
+
+  <svg class="medal" viewBox="0 0 380 480" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ffe680" />
+        <stop offset=".5" stop-color="#ffd23f" />
+        <stop offset="1" stop-color="#f4a300" />
+      </linearGradient>
+    </defs>
+    <g stroke="#2b2340" stroke-width="6" stroke-linejoin="round">
+      <!-- ribbons -->
+      <path d="M120 0 L170 0 L215 170 L165 185 Z" fill="#3a86ff" />
+      <path d="M260 0 L210 0 L165 170 L215 185 Z" fill="#ff5c8a" />
+      <!-- medal -->
+      <circle cx="190" cy="300" r="150" fill="url(#gold)" />
+      <circle cx="190" cy="300" r="112" fill="none" stroke-dasharray="4 14" stroke-linecap="round" />
+      <path d="M190 222 L211 268 L261 273 L223 306 L234 356 L190 330 L146 356 L157 306 L119 273 L169 268 Z" fill="#fff" />
+      <!-- shine -->
+      <path d="M95 240 Q110 190 160 172" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".7" />
+    </g>
+    <!-- sparkles -->
+    <g fill="#ffd23f" stroke="#2b2340" stroke-width="4" stroke-linejoin="round">
+      <path d="M340 150 L350 175 L375 185 L350 195 L340 220 L330 195 L305 185 L330 175 Z" />
+      <path d="M30 380 L37 398 L55 405 L37 412 L30 430 L23 412 L5 405 L23 398 Z" />
+      <path d="M345 410 L351 424 L365 430 L351 436 L345 450 L339 436 L325 430 L339 424 Z" fill="#06d6a0" />
+    </g>
+  </svg>
+  <script>
+    if (new URLSearchParams(location.search).get("lang") === "pl") {
+      document.documentElement.lang = "pl";
+      const pl = {
+        pill: "1 nagroda czeka na Ciebie",
+        h1: 'Masz<br /><span class="hl">nominację!</span>',
+        p: "Ktoś uważa, że należy Ci się<br />wyjątkowy certyfikat.",
+        cta: "Odbierz →",
+        hand: "…zgadniesz, za co?",
+      };
+      document.querySelectorAll("[data-i18n]").forEach((el) => (el.innerHTML = pl[el.dataset.i18n]));
+    }
+  </script>
+</body>
+</html>

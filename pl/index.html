@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Podgląd linku to celowa przynęta: NIE może zdradzać, o czym jest strona. -->
+  <title>🏆 Masz nominację!</title>
+  <meta name="description" content="Ktoś uważa, że należy Ci się wyjątkowy certyfikat. Zgadniesz, za co? Odbiór zajmuje 3 minuty." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rehab.pasi.pl/pl/" />
+  <meta property="og:site_name" content="rehab.pasi.pl" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="🏆 Masz nominację!" />
+  <meta property="og:description" content="Ktoś uważa, że należy Ci się wyjątkowy certyfikat. Zgadniesz, za co? Odbiór zajmuje 3 minuty." />
+  <meta property="og:image" content="https://rehab.pasi.pl/og-image-pl.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Złoty medal i napis: Masz nominację! Ktoś uważa, że należy Ci się wyjątkowy certyfikat." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="🏆 Masz nominację!" />
+  <meta name="twitter:description" content="Ktoś uważa, że należy Ci się wyjątkowy certyfikat. Zgadniesz, za co?" />
+  <meta name="twitter:image" content="https://rehab.pasi.pl/og-image-pl.png" />
+  <link rel="alternate" hreflang="en" href="https://rehab.pasi.pl/" />
+  <link rel="alternate" hreflang="pl" href="https://rehab.pasi.pl/pl/" />
+  <link rel="alternate" hreflang="x-default" href="https://rehab.pasi.pl/" />
+  <meta name="theme-color" content="#ffd23f" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏆</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div><span class="progress__label" id="progressLabel">Terapia: 0%</span></div>
+
+  <nav class="lang-switch" aria-label="Język"><a href="../" hreflang="en" lang="en">EN</a><a href="./" aria-current="true">PL</a></nav>
+
+  <div class="bugs" id="bugs" aria-hidden="true"></div>
+  <div class="squash-toast" id="squashToast" role="status" aria-live="polite"></div>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="tag">🏆 Gratulacje, masz nominację… na odwyk 🩹</div>
+    <h1 class="hero__title">Hej, <span id="heroName">Ty</span>! 👋<br />Podobno padło zdanie:</h1>
+
+    <div class="bubble bubble--big wobble">
+      <span class="bubble__quote">„Aplikacja nie działa.”</span>
+    </div>
+
+    <p class="hero__lead">
+      Spokojnie. Wiele osób tak mówi. Tutaj jest <strong>bezpiecznie</strong>.<br />
+      W ciągu najbliższych <strong>3 minut</strong> dowiemy się, <em>dlaczego</em> te słowa smucą programistów,
+      i poznamy <strong>magiczne słowa</strong>, od których błędy znikają.<br />
+      Będą naklejki. 🌟
+    </p>
+
+    <div class="counter card card--yellow">
+      <div class="counter__label">Dni od ostatniego razu, gdy ktoś powiedział programiście<br /><em>„nie działa”</em></div>
+      <div class="counter__value" id="counterValue">0</div>
+      <div class="counter__sub" id="counterSub">Rekord: 0,0004 dnia</div>
+    </div>
+
+    <a href="#story" class="btn btn--big">Zaczynam terapię →</a>
+  </header>
+
+  <main>
+    <!-- ============ LEKCJA 1: BAJKA ============ -->
+    <section id="story" class="step reveal">
+      <div class="step__num">Lekcja 1</div>
+      <h2>Czas na bajkę 📖</h2>
+      <p class="step__intro">Wyobraź sobie, że burczy Ci w brzuchu. Dzwonisz do pizzerii.</p>
+
+      <div class="chat card">
+        <div class="chat__row chat__row--you"><span class="avatar">🙂</span><div class="bubble">Dzień dobry! Pizza nie działa.</div></div>
+        <div class="chat__row chat__row--them"><div class="bubble bubble--alt">O nie! 😟 Która pizza? Zimna? Przypalona? Nie dojechała? Zamieniła się w ananasa?</div><span class="avatar">👨‍🍳</span></div>
+        <div class="chat__row chat__row--you"><span class="avatar">🙂</span><div class="bubble">No po prostu nie działa.</div></div>
+        <div class="chat__row chat__row--them"><div class="bubble bubble--alt">…a może trzymasz ją do góry nogami?</div><span class="avatar">😐</span></div>
+      </div>
+
+      <p class="step__intro">Głupie, prawda? To teraz idziemy do lekarza.</p>
+
+      <div class="chat card">
+        <div class="chat__row chat__row--you"><span class="avatar">🙂</span><div class="bubble">Pani doktor, nie działam.</div></div>
+        <div class="chat__row chat__row--them"><div class="bubble bubble--alt">Co boli? Od kiedy? Co się działo, zanim się zaczęło?</div><span class="avatar">👩‍⚕️</span></div>
+        <div class="chat__row chat__row--you"><span class="avatar">🙂</span><div class="bubble">Po prostu nie działam. Proszę naprawić.</div></div>
+        <div class="chat__row chat__row--them"><div class="bubble bubble--alt">Czy na obiad znowu były kredki? 🖍️</div><span class="avatar">🤦‍♀️</span></div>
+      </div>
+
+      <div class="moral card card--green">
+        <span class="moral__icon">💡</span>
+        <p><strong>Morał z tej bajki:</strong> pan z pizzerii i pani doktor <em>naprawdę chcą pomóc</em>.
+          Ale nie pomogą, jeśli nie wiedzą, <strong>co</strong> jest nie tak. Z programistami jest dokładnie tak samo!</p>
+      </div>
+    </section>
+
+    <!-- ============ LEKCJA 2: GŁOWA PROGRAMISTY ============ -->
+    <section id="brain" class="step reveal">
+      <div class="step__num">Lekcja 2</div>
+      <h2>Co się dzieje w głowie programisty 🧠</h2>
+      <p class="step__intro">Kiedy mówisz <em>„aplikacja nie działa”</em>, mózg programisty robi <strong>to</strong>:</p>
+
+      <div class="brain card card--purple">
+        <div class="brain__head">🤯</div>
+        <div class="brain__screen" aria-live="polite"><span id="brainText">Czy serwer się pali? 🔥</span></div>
+        <button class="btn" id="brainBtn" type="button">Zakręć mózgiem programisty 🎰</button>
+        <p class="brain__note">Możliwych odpowiedzi jest jakiś <strong>milion</strong>. Programista musi zgadywać. Zgadywanie trwa długo. Długo to smutno. 😢</p>
+      </div>
+
+      <div class="facts">
+        <div class="fact card reveal">
+          <div class="fact__emoji">🔮</div>
+          <h3>Programiści nie są czarodziejami</h3>
+          <p>Nie widzą Twojego ekranu. Nie siedzą w Twoim komputerze. <small>(Jeszcze.)</small></p>
+        </div>
+        <div class="fact card reveal">
+          <div class="fact__emoji">🧱</div>
+          <h3>Aplikacja to wielki zamek z klocków LEGO</h3>
+          <p>Składa się z <strong>tysięcy</strong> małych klocków. „Nie działa” to jak powiedzieć <em>„jeden klocek jest zły”</em>. Ale który?</p>
+        </div>
+        <div class="fact card reveal">
+          <div class="fact__emoji">🕵️</div>
+          <h3>Naprawianie błędów to praca detektywa</h3>
+          <p>I wiesz co? <strong>Jesteś jedynym świadkiem!</strong> Detektyw potrzebuje <em>Twoich</em> wskazówek, żeby złapać błąd.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LEKCJA 3: MAGICZNE SŁOWA ============ -->
+    <section id="magic" class="step reveal">
+      <div class="step__num">Lekcja 3</div>
+      <h2>Magiczne słowa ✨</h2>
+      <p class="step__intro">Zamiast „nie działa” odpowiedz na <strong>pięć małych pytań</strong>. Po jednym na każdy palec! ✋</p>
+
+      <ol class="magic">
+        <li class="magic__item card reveal">
+          <div class="magic__finger">👆</div>
+          <div>
+            <h3>Co robisz?</h3>
+            <p class="magic__example">„Klikam przycisk <b>Zapisz</b> na stronie faktury.”</p>
+          </div>
+        </li>
+        <li class="magic__item card reveal">
+          <div class="magic__finger">🤔</div>
+          <div>
+            <h3>Czego się spodziewasz?</h3>
+            <p class="magic__example">„Że faktura się zapisze.”</p>
+          </div>
+        </li>
+        <li class="magic__item card reveal">
+          <div class="magic__finger">😱</div>
+          <div>
+            <h3>Co się dzieje zamiast tego?</h3>
+            <p class="magic__example">„Wyskakuje czerwone okienko <b>Error 500</b> i nic się nie zapisuje.”</p>
+          </div>
+        </li>
+        <li class="magic__item card reveal">
+          <div class="magic__finger">📍</div>
+          <div>
+            <h3>Gdzie to się dzieje?</h3>
+            <p class="magic__example">„W Chrome na laptopie, na stronie <b>/invoices/new</b>, na koncie anna@example.com.”</p>
+          </div>
+        </li>
+        <li class="magic__item card reveal">
+          <div class="magic__finger">🔁</div>
+          <div>
+            <h3>Czy to się powtarza?</h3>
+            <p class="magic__example">„Za każdym razem. Od dzisiaj rana. Wczoraj wszystko działało.”</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="bonus card card--pink reveal">
+        <div class="bonus__emoji">📸</div>
+        <div>
+          <h3>Naklejka bonusowa: zrzut ekranu!</h3>
+          <p>Jeden obrazek jest wart tysiąca słów. To o <strong>998 słów więcej</strong> niż „nie działa”.<br />
+            <small>Windows: <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> · Mac: <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>4</kbd> · Telefon: przycisk zasilania + ciszej.
+              <br />Nie zdjęcie monitora zrobione ziemniakiem z drugiego końca pokoju. 🥔</small></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LEKCJA 4: KARTKÓWKA ============ -->
+    <section id="quiz" class="step reveal">
+      <div class="step__num">Lekcja 4</div>
+      <h2>Kartkówka! 📝</h2>
+      <p class="step__intro">Spokojnie, jest łatwa. Wybierz wiadomość, która najbardziej pomoże programiście.</p>
+
+      <div class="quiz" id="quizRoot"></div>
+
+      <div class="quiz__score card card--yellow" id="quizScore" hidden></div>
+    </section>
+
+    <!-- ============ LEKCJA 5: TERAZ TY ============ -->
+    <section id="builder" class="step reveal">
+      <div class="step__num">Lekcja 5</div>
+      <h2>Teraz Ty! 🛠️</h2>
+      <p class="step__intro">Uzupełnij pola i kliknij <strong>Kopiuj</strong>. Potem wyślij <em>to</em> programiście zamiast „nie działa”. I patrz, jak się uśmiecha. 😊</p>
+
+      <div class="builder">
+        <form class="builder__form card" id="builderForm" autocomplete="off">
+          <label>👆 Co robisz?
+            <textarea name="did" rows="2" placeholder="Otwieram Raporty i klikam „Eksportuj do PDF”."></textarea>
+          </label>
+          <label>🤔 Czego się spodziewasz?
+            <textarea name="expected" rows="2" placeholder="Że pobierze się plik PDF."></textarea>
+          </label>
+          <label>😱 Co się dzieje zamiast tego?
+            <textarea name="actual" rows="2" placeholder="Kółeczko kręci się bez końca. Pliku brak. Czekam już 5 minut."></textarea>
+          </label>
+          <label>📍 Gdzie? (aplikacja, strona, przeglądarka, telefon…)
+            <input name="where" type="text" placeholder="Firefox na Windowsie, https://app.example.com/reports" />
+          </label>
+          <label>🔁 Czy to się powtarza?
+            <select name="again">
+              <option value="">— wybierz —</option>
+              <option>Za każdym razem</option>
+              <option>Czasami</option>
+              <option>Tylko raz</option>
+              <option>Jeszcze nie sprawdzane</option>
+            </select>
+          </label>
+          <label class="check"><input type="checkbox" name="screenshot" /> <span>📸 Zrzut ekranu jest w załączniku (prawdziwy, nie ziemniaczany)</span></label>
+        </form>
+
+        <div class="builder__preview card card--paper">
+          <div class="builder__meter">
+            <span>Pomocność:</span>
+            <div class="meter"><div class="meter__fill" id="meterFill"></div></div>
+            <span id="meterEmoji">😶</span>
+          </div>
+          <pre id="reportPreview" class="report"></pre>
+          <button class="btn" id="copyBtn" type="button">📋 Kopiuj zgłoszenie</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ŚLUBOWANIE ============ -->
+    <section id="pledge" class="step reveal">
+      <div class="step__num">Ostatni krok</div>
+      <h2>Ślubowanie 🤞</h2>
+      <p class="step__intro">Połóż rękę na sercu (albo na klawiaturze) i powtarzaj za mną:</p>
+
+      <form class="pledge card" id="pledgeForm">
+        <label class="check"><input type="checkbox" required /> <span>Nigdy więcej nie powiem samego <em>„nie działa”</em>.</span></label>
+        <label class="check"><input type="checkbox" required /> <span>Powiem, <strong>co robię</strong>, <strong>czego się spodziewam</strong> i <strong>co się dzieje zamiast tego</strong>.</span></label>
+        <label class="check"><input type="checkbox" required /> <span>Powiem, <strong>gdzie</strong> to się dzieje i czy <strong>się powtarza</strong>.</span></label>
+        <label class="check"><input type="checkbox" required /> <span>Wyślę zrzut ekranu. Prawdziwy. Bez ziemniaków. 🥔</span></label>
+        <label class="pledge__name">Moje imię to
+          <input type="text" id="pledgeName" maxlength="40" placeholder="Imię" required />
+        </label>
+        <button class="btn btn--big" id="graduateBtn" type="submit" disabled>Kończę terapię! 🎓</button>
+      </form>
+
+      <div class="certificate" id="certificate" hidden>
+        <div class="certificate__inner">
+          <div class="certificate__seal">🏅</div>
+          <div class="certificate__kicker">Certyfikat Ukończenia Terapii</div>
+          <p>Niniejszym zaświadcza się, że</p>
+          <div class="certificate__name" id="certName">Ktoś</div>
+          <p>to osoba, która ukończyła pełny program terapii i od dziś nosi zaszczytny tytuł<br /><strong>Mistrza Zgłaszania Błędów™</strong></p>
+          <p class="certificate__small">oraz uroczyście obiecuje, że już nigdy nie powie „aplikacja nie działa” bez magicznych słów.</p>
+          <div class="certificate__footer">
+            <div><div class="sig">Dr Programista</div><div class="line"></div>Kierownik Ośrodka Terapii</div>
+            <div><div class="sig" id="certDate">dzisiaj</div><div class="line"></div>Data wyzdrowienia</div>
+          </div>
+        </div>
+        <div class="certificate__actions">
+          <button class="btn" type="button" id="printBtn">🖨️ Wydrukuj i powieś na lodówce</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Zrobione z ❤️ i <em>odrobiną</em> frustracji przez programistę.</p>
+    <p class="footer__small">Podczas tworzenia tej strony nie ucierpiał żaden użytkownik. Kilku programistów — owszem.<br />
+      Psst: spróbuj rozgnieść robaki latające po stronie. Widzisz? Błędy łatwo naprawić, kiedy wiadomo, <em>gdzie dokładnie</em> są. 🐛</p>
+  </footer>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="../script.js"></script>
+</body>
+</html>
