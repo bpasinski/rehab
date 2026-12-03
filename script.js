@@ -9,7 +9,7 @@
   const STRINGS = {
     en: {
       locale: "en",
-      title: "“The app does not work” — Rehabilitation Center 🩹",
+      title: "“It does not work” — Rehabilitation Center 🩹",
       progress: "Recovery",
       record: (d) => "Record: " + d + " days",
       incidents: [
@@ -23,7 +23,7 @@
         "Is the server on fire? 🔥",
         "Is their Wi-Fi off? 📵",
         "Did they forget the password? 🔑",
-        "Is it a different app entirely? 🤷",
+        "What even is “it”? 🤷",
         "Did the cat walk on the keyboard? 🐈",
         "Is it slow, or actually broken? 🐢",
         "Did it ever work? 🤔",
@@ -116,7 +116,7 @@ ${r.again}
 
     pl: {
       locale: "pl-PL",
-      title: "„Aplikacja nie działa” — Ośrodek Terapii 🩹",
+      title: "„Nie działa” — Ośrodek Terapii 🩹",
       progress: "Terapia",
       record: (d) => "Rekord: " + d + " dnia",
       incidents: [
@@ -130,7 +130,7 @@ ${r.again}
         "Czy serwer się pali? 🔥",
         "Czy Wi-Fi jest wyłączone? 📵",
         "Czy hasło wyleciało z głowy? 🔑",
-        "Czy to w ogóle ta aplikacja? 🤷",
+        "Co to w ogóle jest „to”? 🤷",
         "Czy kot przeszedł po klawiaturze? 🐈",
         "Działa wolno czy wcale? 🐢",
         "Czy to kiedykolwiek działało? 🤔",

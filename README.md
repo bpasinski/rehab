@@ -1,6 +1,6 @@
 # rehab.pasi.pl 🩹
 
-A gentle, 3-minute recovery program for people who say *"the app does not work"*.
+A gentle, 3-minute recovery program for people who say *"it does not work"*.
 
 Static site: plain HTML/CSS/JS, no build step.
 
